@@ -12,7 +12,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 ## Open source
 
 - **[beka](https://github.com/zhamann/beka)** keeps a household's financial records for an AI agent, in one local SQLite file and without a bank login. Rust. ([Why I built it](https://zhamann.com/projects/beka/))
-- **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on your own computer, gives them a sandboxed Claude Code or Codex to call, and records what each run did and how many tokens it used. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
+- **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on a machine you control, laptop or server, gives them a sandboxed Claude Code or Codex to call, and records what each run did and how many tokens it used. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
 - **[yehi](https://github.com/zhamann/yehi)** turns one JSON file into an MP4 in seconds, compositing every frame on the GPU. Rust and wgpu. ([Write-up](https://zhamann.com/projects/yehi/))
 - **[manna](https://github.com/zhamann/manna)** is a simple, fast, self-hosted recipe app with a step-by-step cook mode. One Docker container, one SQLite file. ([Write-up](https://zhamann.com/projects/manna/))
 - **[skills](https://github.com/zhamann/skills)** are agent skills for writing code, prose, and prompts, and for shipping pull requests.
