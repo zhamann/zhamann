@@ -9,7 +9,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 ## Products
 
 - **[RaceNear](https://racenear.com)** shows the running races around your town, soonest first, with what each one costs. Its MCP server lets assistants like Claude answer race questions with no sign-in. ([How it's built](https://zhamann.com/projects/racenear/))
-- **[Kilo](https://textkilo.com)** is an agentic fitness coach in iMessage. It writes your lifting and running program, sends each day's workout, and reworks the plan when your week changes. ([How it's built](https://zhamann.com/projects/kilo/))
+- **[Kilo](https://textkilo.com)** is an agentic fitness coach in iMessage. It writes your lifting and running program, sends each day's workout, and adjusts the plan when your week changes. ([How it's built](https://zhamann.com/projects/kilo/))
 
 ## Open source
 
