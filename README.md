@@ -7,7 +7,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 ## Products
 
 - **[RaceNear](https://racenear.com)** is a U.S. running-race directory that finds races near you, with an MCP server so assistants can answer race questions. ([How it's built](https://zhamann.com/projects/racenear/))
-- **[Kilo](https://textkilo.com)** is an AI strength coach you text. It writes the program, sends each day's workout over iMessage, and remembers your training. In beta. ([How it's built](https://zhamann.com/projects/kilo/))
+- **[Kilo](https://textkilo.com)** is an agentic fitness coach in iMessage. It writes your lifting and running program, sends each day's workout, and reworks the plan when your week changes. ([How it's built](https://zhamann.com/projects/kilo/))
 
 ## Open source
 
@@ -19,4 +19,4 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 
 ## Get in touch
 
-Need software built for your business? I consult as [Artios](https://artios.dev). Otherwise, ask me how any of it works at [contact@zhamann.com](mailto:contact@zhamann.com), or find me on [LinkedIn](https://www.linkedin.com/in/zhamann).
+Need software built for your business? I consult as [Artios](https://artios.dev). Otherwise, ask me how any of it works at [contact@zhamann.com](mailto:contact@zhamann.com), or find me on [X](https://x.com/devzham) and [LinkedIn](https://www.linkedin.com/in/zhamann).
