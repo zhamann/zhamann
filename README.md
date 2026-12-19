@@ -2,7 +2,7 @@
 
 Full-stack software engineer. I'm the sole developer at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. I design, build, and run the applications every employee at the firm works in and the ones hundreds of clients use.
 
-After hours I ship my own products and open-source tools, and I let coding agents write most of the code. Between November 1 and December 18, 2026, that came to more than 480 merged pull requests. I write up what it takes on [my blog](https://zhamann.com/blog/).
+After hours I ship my own products and open-source tools with coding agents that I set up and direct. Between November 1 and December 18, 2026, I merged more than 480 pull requests this way. I write up what I've learned about getting good work out of agents on [my blog](https://zhamann.com/blog/).
 
 Everything below is written up in more detail at **[zhamann.com](https://zhamann.com)**.
 
