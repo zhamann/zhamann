@@ -1,21 +1,32 @@
 # Zac Hamann
 
-Full-stack software engineer. I work at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. After hours I ship my own products.
+Full-stack software engineer. I'm the sole developer at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. I design, build, and run the applications every employee at the firm works in and the ones hundreds of clients use.
+
+After hours I ship my own products and open-source tools, and I let coding agents write most of the code. Between November 1 and December 18, 2026, that came to more than 480 merged pull requests. I write up what it takes on [my blog](https://zhamann.com/blog/).
 
 Everything below is written up in more detail at **[zhamann.com](https://zhamann.com)**.
 
 ## Products
 
-- **[RaceNear](https://racenear.com)** is a U.S. running-race directory that finds races near you, with an MCP server so assistants can answer race questions. ([How it's built](https://zhamann.com/projects/racenear/))
+- **[RaceNear](https://racenear.com)** shows the running races around your town, soonest first, with what each one costs. Its MCP server lets assistants like Claude answer race questions with no sign-in. ([How it's built](https://zhamann.com/projects/racenear/))
 - **[Kilo](https://textkilo.com)** is an agentic fitness coach in iMessage. It writes your lifting and running program, sends each day's workout, and reworks the plan when your week changes. ([How it's built](https://zhamann.com/projects/kilo/))
 
 ## Open source
 
-- **[beka](https://github.com/zhamann/beka)** keeps a household's financial records for an AI agent, in one local SQLite file and without a bank login. Rust. ([Why I built it](https://zhamann.com/projects/beka/))
-- **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on a machine you control, laptop or server, gives them a sandboxed Claude Code or Codex to call, and records what each run did and how many tokens it used. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
-- **[yehi](https://github.com/zhamann/yehi)** turns one JSON file into an MP4 in seconds, compositing every frame on the GPU. Rust and wgpu. ([Write-up](https://zhamann.com/projects/yehi/))
-- **[manna](https://github.com/zhamann/manna)** is a simple, fast, self-hosted recipe app with a step-by-step cook mode. One Docker container, one SQLite file. ([Write-up](https://zhamann.com/projects/manna/))
-- **[skills](https://github.com/zhamann/skills)** are agent skills for writing code, prose, and prompts, and for shipping pull requests.
+- **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on a machine you control, laptop or server, and lets them call Claude Code or Codex in a sandbox under the sign-in you already have, so it needs no API key. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
+- **[yehi](https://github.com/zhamann/yehi)** renders video from one JSON file on the GPU, with no browser. Nine seconds of 1080x1920 renders in about 1.5 s on an Apple M4. Rust and wgpu. ([Write-up](https://zhamann.com/projects/yehi/))
+- **[beka](https://github.com/zhamann/beka)** lets an AI agent answer questions about your household's money from your real records, kept in one local SQLite file with no bank login. Rust. ([Why I built it](https://zhamann.com/projects/beka/))
+- **[manna](https://github.com/zhamann/manna)** is a self-hosted recipe app built for cooking from. Paste a link to import a recipe, then cook it one step at a time on your phone. One Docker container, one SQLite file, no accounts. TypeScript. ([Write-up](https://zhamann.com/projects/manna/))
+- **[skills](https://github.com/zhamann/skills)** are the four agent skills I use on almost every project, for code, prose, prompts and pull requests. Each is one Markdown file with no scripts. Install one with `npx skills add zhamann/skills --skill write`. ([Why they work the way they do](https://zhamann.com/blog/tell-your-agent-what-you-want/))
+
+## Writing
+
+- [Keep your scheduled agents in one place](https://zhamann.com/blog/keep-your-scheduled-agents-in-one-place/)
+- [Tell your agent what you want, not what to avoid](https://zhamann.com/blog/tell-your-agent-what-you-want/)
+- [Speed up everything around your agents](https://zhamann.com/blog/speed-up-everything-around-your-agents/)
+- [You should use small, self-hosted apps with your agent](https://zhamann.com/blog/use-small-self-hosted-apps-with-your-agent/)
+
+New posts go out in the [RSS feed](https://zhamann.com/rss.xml).
 
 ## Get in touch
 
