@@ -14,6 +14,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 ## Open source
 
 - **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on a machine you control, laptop or server, and lets them call Claude Code or Codex in a sandbox under the sign-in you already have, so it needs no API key. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
+- **[goshen](https://github.com/zhamann/goshen)** deploys web apps to your own server with one command. A short file in the app's repo says what it needs, and goshen sets up Docker, HTTPS and the database on a fresh Ubuntu server. It runs zhamann.com and RaceNear. Rust. ([Write-up](https://zhamann.com/projects/goshen/))
 - **[yehi](https://github.com/zhamann/yehi)** renders video from one JSON file on the GPU, with no browser. Nine seconds of 1080x1920 renders in about 1.5 s on an Apple M4. Rust and wgpu. ([Write-up](https://zhamann.com/projects/yehi/))
 - **[beka](https://github.com/zhamann/beka)** lets an AI agent answer questions about your household's money from your real records, kept in one local SQLite file with no bank login. Rust. ([Why I built it](https://zhamann.com/projects/beka/))
 - **[manna](https://github.com/zhamann/manna)** is a self-hosted recipe app built for cooking from. Paste a link to import a recipe, then cook it one step at a time on your phone. One Docker container, one SQLite file, no accounts. TypeScript. ([Write-up](https://zhamann.com/projects/manna/))
