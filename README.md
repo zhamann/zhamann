@@ -20,15 +20,6 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 - **[manna](https://github.com/zhamann/manna)** is a self-hosted recipe app built for cooking from. Paste a link to import a recipe, then cook it one step at a time on your phone. One Docker container, one SQLite file, no accounts. TypeScript. ([Write-up](https://zhamann.com/projects/manna/))
 - **[skills](https://github.com/zhamann/skills)** are the four agent skills I use on almost every project, for code, prose, prompts and pull requests. Each is one Markdown file with no scripts. Install one with `npx skills add zhamann/skills --skill write`. ([Why they work the way they do](https://zhamann.com/blog/tell-your-agent-what-you-want/))
 
-## Writing
-
-- [Keep your scheduled agents in one place](https://zhamann.com/blog/keep-your-scheduled-agents-in-one-place/)
-- [Tell your agent what you want, not what to avoid](https://zhamann.com/blog/tell-your-agent-what-you-want/)
-- [Speed up everything around your agents](https://zhamann.com/blog/speed-up-everything-around-your-agents/)
-- [You should use small, self-hosted apps with your agent](https://zhamann.com/blog/use-small-self-hosted-apps-with-your-agent/)
-
-New posts go out in the [RSS feed](https://zhamann.com/rss.xml).
-
 ## Get in touch
 
 Need software built for your business? I consult as [Artios](https://artios.dev). Otherwise, ask me how any of it works at [contact@zhamann.com](mailto:contact@zhamann.com), or find me on [X](https://x.com/devzham) and [LinkedIn](https://www.linkedin.com/in/zhamann).
