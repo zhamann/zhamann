@@ -14,6 +14,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 ## Open source
 
 - **[jethro](https://github.com/zhamann/jethro)** is cron for AI agents. It runs your scripts on a schedule on a machine you control, laptop or server, and lets them call Claude Code or Codex in a sandbox under the sign-in you already have, so it needs no API key. Rust. ([Write-up](https://zhamann.com/projects/jethro/))
+- **[jericho](https://github.com/zhamann/jericho)** is a to-do list in your Mac's menu bar that coding agents fill in when they need you. Check off a step, and the agent that was waiting gets back to work. Swift. ([Write-up](https://zhamann.com/projects/jericho/))
 - **[goshen](https://github.com/zhamann/goshen)** deploys web apps to your own server with one command. A short file in the app's repo says what it needs, and goshen sets up Docker, HTTPS and the database on a fresh Ubuntu server. It runs zhamann.com and RaceNear. Rust. ([Write-up](https://zhamann.com/projects/goshen/))
 - **[yehi](https://github.com/zhamann/yehi)** renders video from one JSON file on the GPU, with no browser. Nine seconds of 1080x1920 renders in about 1.5 s on an Apple M4. Rust and wgpu. ([Write-up](https://zhamann.com/projects/yehi/))
 - **[beka](https://github.com/zhamann/beka)** lets an AI agent answer questions about your household's money from your real records, kept in one local SQLite file with no bank login. Rust. ([Why I built it](https://zhamann.com/projects/beka/))
