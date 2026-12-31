@@ -1,6 +1,6 @@
 # Zac Hamann
 
-Full-stack software engineer. I'm the sole developer at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. I design, build, and run the applications every employee at the firm works in and the ones hundreds of clients use.
+I'm a software engineer who designs, builds, and runs whole products, from the architecture to production. I'm the sole developer at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. I own the applications every employee at the firm works in and the ones hundreds of clients use.
 
 After hours I ship my own products and open-source tools with coding agents that I set up and direct, and I've merged hundreds of pull requests this way. I write up what I've learned about getting good work out of agents on [my blog](https://zhamann.com/blog/).
 
