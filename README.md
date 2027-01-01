@@ -1,8 +1,10 @@
 # Zac Hamann
 
-I'm a software engineer who designs, builds, and runs whole products, from the architecture to production. I'm the sole developer at an investment advisory firm, where I went from intern to owner of the firm's software platform in five years. I own the applications every employee at the firm works in and the ones hundreds of clients use.
+I taught myself to program, and in five years I went from intern to owner of the software platform at an investment advisory firm. I'm its sole developer, and I design, build, and run the applications every employee at the firm works in and the ones hundreds of clients use.
 
 After hours I ship my own products and open-source tools with coding agents that I set up and direct, and I've merged hundreds of pull requests this way. I write up what I've learned about getting good work out of agents on [my blog](https://zhamann.com/blog/).
+
+I think most limitations aren't real, and AI is removing more of them. What's left is having the creativity and agency to decide what to do with the time it gives back.
 
 Everything below is written up in more detail at **[zhamann.com](https://zhamann.com)**.
 
@@ -10,6 +12,7 @@ Everything below is written up in more detail at **[zhamann.com](https://zhamann
 
 - **[Kilo](https://textkilo.com)** is an agentic fitness coach in iMessage. It writes your lifting and running program, sends each day's workout, and adjusts the plan when your week changes. ([How it's built](https://zhamann.com/projects/kilo/))
 - **[RaceNear](https://racenear.com)** shows the running races around your town, soonest first, with what each one costs. Its MCP server lets assistants like Claude answer race questions with no sign-in. ([How it's built](https://zhamann.com/projects/racenear/))
+- **[Recounted](https://recounted.org)** teaches the Bible one passage at a time, with year-long reading plans to follow or print. ([How it's built](https://zhamann.com/projects/recounted/))
 
 ## Open source
 
